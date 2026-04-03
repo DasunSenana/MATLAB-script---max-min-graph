@@ -1,0 +1,30 @@
+% Data
+year = 2014:2025;
+
+minTemp = [7.148148148,7.467592593,6.925925926,6.648148148,6.634259259,5.916666667,6.328703704,6.273148148,5.861111111,5.152777778,6.726851852,7.277778];
+maxTemp = [21.38888889,21.28703704,19.89814815,18.84722222,19.98148148,18.04166667,19.80555556,19.99537037,20.59722222,17.43055556,19.12037037,15.77778];
+
+% Create figure
+figure
+
+% Plot lines
+plot(year, minTemp, 'r-', 'LineWidth', 2)
+hold on
+plot(year, maxTemp, 'b-', 'LineWidth', 2)
+
+% Labels
+xlabel('Year', 'FontSize', 14, 'FontName', 'Calibri')
+ylabel('Temperature (°C)', 'FontSize', 14, 'FontName', 'Calibri')
+
+% Axis limits
+xlim([2014 2025])
+ylim([4 22])
+
+% Legend
+legend('Min Temp', 'Max Temp', 'Location', 'southeast', 'FontName', 'Times New Roman')
+
+% Grid
+grid on
+
+% Formatting for axes
+set(gca, 'FontSize', 12, 'FontName', 'Times New Roman')
